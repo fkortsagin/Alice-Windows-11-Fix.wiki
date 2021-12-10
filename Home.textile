@@ -1,0 +1,5 @@
+Welcome to the Alice-Windows-11-Fix wiki!
+# Change this line
+" Alice1Path=..\..\..\Alice1\bin " 
+# To
+" Alice1Path=..\..\Alice1\bin "
